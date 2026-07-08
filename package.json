@@ -1,0 +1,22 @@
+{
+  "name": "vibecode-mysql-project",
+  "version": "1.0.0",
+  "module": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "elysia": "^1.0.12",
+    "drizzle-orm": "^0.30.10",
+    "mysql2": "^3.9.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.21.4",
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7"
+  }
+}
